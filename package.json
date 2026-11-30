@@ -1,0 +1,24 @@
+{
+  "name": "com.company.test",
+  "displayName": "Package Test",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Custom package test",
+  "keywords": [
+    "upm",
+    "package",
+    "editor"
+  ],
+  "author": {
+    "name": "Company Name",
+    "email": "company@example.com",
+    "url": "https://www.company.com"
+  },
+  "samples": [
+    {
+      "displayName": "Sample01",
+      "description": "Sample01",
+      "path": "Samples~/Sample01"
+    }
+  ]
+}
